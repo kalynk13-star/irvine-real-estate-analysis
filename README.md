@@ -1,7 +1,8 @@
 # Irvine Real Estate: History & Forecast (2000-2026)
 
 ## Live Dashboard
-[View on Looker Studio]([url](https://lookerstudio.google.com/reporting/77ccd1b3-eaba-4fab-b994-465851ed33ed))
+View on Looker Studio:
+https://lookerstudio.google.com/reporting/77ccd1b3-eaba-4fab-b994-465851ed33ed
 
 ## Business Questions
 - How have Irvine home values trended historically since 2000?
